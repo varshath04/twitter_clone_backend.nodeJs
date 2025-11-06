@@ -1,0 +1,19 @@
+### Register a New User
+POST http://localhost:3000/register/
+Content-Type: application/json
+
+{
+  "username": "varshath",
+  "password": "mypassword",
+  "name": "Varshath Aunaganti",
+  "gender": "male"
+}
+
+### Login with valid credentials
+POST http://localhost:3000/login/
+Content-Type: application/json
+
+{
+  "username": "varshath",
+  "password": "mypassword"
+}
